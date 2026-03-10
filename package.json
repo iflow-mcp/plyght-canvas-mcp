@@ -1,11 +1,14 @@
 {
-  "name": "canvas-mcp-server",
+  "name": "@iflow-mcp/plyght-canvas-mcp",
   "version": "1.0.0",
   "description": "MCP server for Canvas LMS student features",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "iflow-mcp_plyght-canvas-mcp": "build/index.js"
+  },
   "scripts": {
-    "build": "bun build src/index.ts --outdir build --target node",
+    "build": "tsc",
     "dev": "bun run src/index.ts",
     "format": "prettier --write 'src/**/*.ts'",
     "lint": "eslint src/**/*.ts",
